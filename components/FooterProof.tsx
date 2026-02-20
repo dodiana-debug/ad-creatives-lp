@@ -60,7 +60,7 @@ export default function FooterProof() {
         <p className="text-[13px] font-semibold text-white mb-1">
           &ldquo;I saved $1,200 on a business class flight without doing anything different.&rdquo;
         </p>
-        <p className="text-[11px] text-white/40">— Verified Chrome Web Store review</p>
+        <p className="text-[11px] text-white/40">Verified Chrome Web Store review</p>
       </div>
 
       {/* Press logos */}

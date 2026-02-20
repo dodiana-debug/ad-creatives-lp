@@ -53,7 +53,7 @@ function ResultCard({ result, onReset }: { result: RouteResult; onReset: () => v
   if (!result.found) {
     return (
       <div className="flex flex-col gap-2">
-        <Bubble msg={{ id: "no", role: "assistant", text: "No data on this route yet — install free and we'll alert you when prices drop." }} />
+        <Bubble msg={{ id: "no", role: "assistant", text: "No data on this route yet. Install free and we'll let you know when prices drop." }} />
         <a href={COS_URL} target="_blank" rel="noopener noreferrer"
           className="block w-full h-9 bg-[#1B2A4A] hover:bg-[#243755] text-white text-[13px] font-semibold rounded-lg transition-colors flex items-center justify-center">
           Install Free →
@@ -90,7 +90,7 @@ function ResultCard({ result, onReset }: { result: RouteResult; onReset: () => v
 
       <a href={COS_URL} target="_blank" rel="noopener noreferrer"
         className="block w-full h-9 bg-[#1B2A4A] hover:bg-[#243755] text-white text-[13px] font-semibold rounded-lg transition-colors flex items-center justify-center">
-        Add to Chrome — it&apos;s free
+        Add to Chrome, it&apos;s free
       </a>
       <button onClick={onReset} className="text-[11px] text-gray-400 hover:text-gray-600 text-center">Check another route</button>
     </div>

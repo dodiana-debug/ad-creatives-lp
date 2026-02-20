@@ -41,7 +41,7 @@ export default function SavingsCalculator() {
 
   return (
     <section className="w-full bg-[#F5F1EB] py-20 border-t border-dashed border-[#D4CEC6]">
-      <div className="max-w-[520px] mx-auto px-5 flex flex-col items-center text-center">
+      <div className="max-w-[1200px] mx-auto px-5 flex flex-col items-center text-center">
 
         <p className="text-[10px] font-semibold tracking-[0.14em] uppercase text-text-muted opacity-70 mb-3">
           Savings estimator
@@ -50,11 +50,11 @@ export default function SavingsCalculator() {
           How much could you<br />save in a year?
         </h2>
         <p className="text-[16px] text-text-muted leading-relaxed mb-10">
-          Tell us how you travel — we&apos;ll estimate your savings.
+          Tell us how you travel and we&apos;ll show you the numbers.
         </p>
 
         {/* Single card */}
-        <div className="w-full bg-white rounded-2xl border border-[#E8E2D9] shadow-sm px-7 py-7">
+        <div className="w-full max-w-[560px] bg-white rounded-2xl border border-[#E8E2D9] shadow-sm px-7 py-7">
 
           {/* Trip type */}
           <div className="flex rounded-xl border border-[#E8E2D9] overflow-hidden mb-7">
@@ -107,7 +107,7 @@ export default function SavingsCalculator() {
             </span>
           </div>
           <p className="text-[12px] text-text-muted mt-2 text-right">
-            Enough for an extra trip — or a business class upgrade.
+            Enough for an extra trip, or a business class upgrade.
           </p>
 
         </div>
@@ -117,9 +117,9 @@ export default function SavingsCalculator() {
           href="https://chromewebstore.google.com/detail/capital-one-shopping-save/nenlahapcbofgnanklpelkaejcehkggg?hl=en-US"
           target="_blank"
           rel="noopener noreferrer"
-          className="btn mt-7 w-full h-[56px] bg-navy hover:bg-navy-hover text-white text-[16px] font-semibold rounded-xl transition-colors duration-150 flex items-center justify-center"
+          className="btn mt-7 w-full max-w-[560px] h-[56px] bg-navy hover:bg-navy-hover text-white text-[16px] font-semibold rounded-xl transition-colors duration-150 flex items-center justify-center"
         >
-          Add to Chrome — it&apos;s free
+          Add to Chrome, it&apos;s free
         </a>
         <div className="flex items-center gap-2 mt-3">
           <span className="text-amber-400 text-[14px] tracking-tight">★★★★★</span>

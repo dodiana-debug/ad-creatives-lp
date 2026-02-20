@@ -7,13 +7,13 @@ const TOTAL_FRAMES = 5;
 const FRAMES = [
   {
     tag: "The search",
-    headline: "Gary found the same flight everyone else found.",
+    headline: "Linda found the same flight everyone else found.",
     body: "Business Class. JFK → CDG. $4,800. The price hadn't moved in weeks.",
   },
   {
     tag: "The fix",
     headline: "One click. Free. 30 seconds.",
-    body: "A coworker mentioned Capital One Shopping. Gary added it to Chrome without thinking much of it.",
+    body: "A friend mentioned Capital One Shopping. Linda added it to Chrome without thinking much of it.",
   },
   {
     tag: "Running quietly",
@@ -22,13 +22,13 @@ const FRAMES = [
   },
   {
     tag: "The moment",
-    headline: "Gary's price just changed.",
+    headline: "Linda's price just changed.",
     body: "Same seat. Same flight. Same cabin. Capital One Shopping surfaced it for $780.",
   },
   {
     tag: "Checkout",
     headline: "Same seat. Same cabin. $4,020 less.",
-    body: "The coupon applied automatically at checkout. Gary didn't lift a finger.",
+    body: "The coupon applied automatically at checkout. Linda didn't lift a finger.",
   },
 ];
 
@@ -480,7 +480,7 @@ function Frame4Visual({ frameProgress }: { frameProgress: number }) {
             <div>
               <p className="text-[11px] font-semibold text-gray-800">Business Class · JFK → CDG</p>
               <p className="text-[9px] text-gray-400 mt-0.5">DL 401 · Mar 15, 2025</p>
-              <p className="text-[9px] text-gray-400">1 Passenger: Gary Henderson</p>
+              <p className="text-[9px] text-gray-400">1 Passenger: Linda Henderson</p>
             </div>
             <div className="w-5 h-5 rounded bg-[#E3234C] flex items-center justify-center shrink-0 mt-0.5">
               <span className="text-white text-[7px] font-extrabold">DL</span>
@@ -597,7 +597,7 @@ export default function ScrollStory() {
 
           {/* Section eyebrow */}
           <p className="text-[10px] font-semibold tracking-[0.14em] uppercase text-navy opacity-60 mb-8">
-            How Gary did it
+            How Linda did it
           </p>
 
           <div className="flex flex-col md:flex-row items-center gap-10">
@@ -646,7 +646,7 @@ export default function ScrollStory() {
         {/* Scroll hint — only on first frame */}
         {frame === 0 && (
           <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 animate-fade-in">
-            <p className="text-[10px] text-text-muted">Scroll to follow Gary&apos;s story</p>
+            <p className="text-[10px] text-text-muted">Scroll to follow Linda&apos;s story</p>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="text-text-muted animate-bounce">
               <path d="M12 5v14M5 12l7 7 7-7" />
             </svg>

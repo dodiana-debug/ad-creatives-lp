@@ -84,7 +84,7 @@ export default function OptionCPreview() {
         Step 1 · Install
       </button>
       <h3 className="text-[42px] sm:text-[52px] font-bold text-white leading-tight mb-4">
-        Linda added it to Chrome<br />in 30 seconds. <span className="italic">For free.</span>
+        Linda added it to Chrome<br />in 30 seconds. <span className="not-italic text-white/40">For free.</span>
       </h3>
       <p className="text-[17px] text-white/60 leading-relaxed max-w-[540px] mb-8">
         A friend mentioned it. Linda found it{" "}

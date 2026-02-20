@@ -33,8 +33,21 @@ export default function Step3Preview() {
   }
 
   useEffect(() => {
-    const id = setTimeout(fireConfetti, 800);
-    return () => clearTimeout(id);
+    const card = cardRef.current;
+    if (!card) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting) {
+          setTimeout(fireConfetti, 400);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.5 },
+    );
+
+    observer.observe(card);
+    return () => observer.disconnect();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -54,12 +67,12 @@ export default function Step3Preview() {
         Step 3 · Checkout
       </button>
       <h3 className="text-[42px] sm:text-[52px] font-bold text-white leading-tight mb-4">
-        Linda paid $2,560.<br /><span className="italic">Not $3,200.</span>
+        Linda paid $2,560.<br /><span className="not-italic text-white/60">Not $3,200.</span>
       </h3>
       <p className="text-[17px] text-white/60 leading-relaxed max-w-[540px] mb-3">
-        The best code was already waiting. All he did was click Pay.
+        The best code was already waiting. All she did was click Pay.
       </p>
-      <p className="text-[15px] text-white/40 mb-8">
+      <p className="text-[17px] text-white/60 mb-8">
         Yours could look exactly like this.{" "}
         <a href={CWS_URL} target="_blank" rel="noopener noreferrer" className="relative inline-block text-white/70 hover:text-white transition-colors">
           Try it free →
@@ -129,7 +142,7 @@ export default function Step3Preview() {
               rel="noopener noreferrer"
               className="btn w-full h-[60px] bg-navy hover:bg-navy-hover text-white text-[18px] font-semibold rounded-lg transition-colors duration-150 flex items-center justify-center gap-2"
             >
-              Add to Chrome — it&apos;s free
+              Add to Chrome, it&apos;s free
             </a>
             <p className="text-center text-[10px] text-gray-400 mt-2">Secure checkout · No booking fees</p>
           </div>

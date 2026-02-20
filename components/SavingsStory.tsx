@@ -2,26 +2,26 @@ const steps = [
   {
     icon: "🎫",
     label: "3 weeks before departure",
-    title: "Gary is shopping for Business Class",
-    body: "JFK → CDG, March 15th. He'd been watching the same DL 401 flight for weeks. Every airline site quoted the same thing: $4,800 for Business Class.",
+    title: "Linda is shopping for Business Class",
+    body: "JFK → CDG, March 15th. She'd been watching the same DL 401 flight for weeks. Every airline site quoted the same thing: $4,800 for Business Class.",
   },
   {
     icon: "💡",
     label: "That evening",
-    title: "A coworker mentions a free trick",
-    body: "\"I flew Business to Paris last month for under $800,\" said his coworker. Same airline. Same cabin. Gary didn't believe it.",
+    title: "A friend mentions a free trick",
+    body: "\"I flew Business to Paris last month for under $800,\" said her friend. Same airline. Same cabin. Linda didn't believe it.",
   },
   {
     icon: "⚡",
     label: "30 seconds later",
-    title: "He checks his route",
-    body: "A free browser extension scanned his JFK→CDG route instantly. Business Class. DL 401. March 15th. It found the same seat — at a fraction of the price.",
+    title: "She checks her route",
+    body: "A free browser extension scanned her JFK→CDG route instantly. Business Class. DL 401. March 15th. It found the same seat — at a fraction of the price.",
   },
   {
     icon: "💺",
     label: "Boarding day",
     title: "Seat 3B. $780 total.",
-    body: "Gary settles into his flat-bed seat. In 3A: Margaret Wilson, who booked directly. Her receipt: $4,800. Same flight. Same cabin. Same row.",
+    body: "Linda settles into her flat-bed seat. In 3A: Margaret Wilson, who booked directly. Her receipt: $4,800. Same flight. Same cabin. Same row.",
     highlight: true,
   },
 ];
@@ -36,7 +36,7 @@ export default function SavingsStory() {
           A real story
         </p>
         <h2 className="text-[22px] font-bold text-text-primary leading-snug">
-          How Gary flew Business Class<br />
+          How Linda flew Business Class<br />
           <span className="text-navy">for $780 instead of $4,800</span>
         </h2>
       </div>
@@ -80,7 +80,7 @@ export default function SavingsStory() {
                   <div className="mt-3 inline-flex items-center gap-2 bg-[#F0FBF4] border border-[#B6E6C9] rounded-lg px-3 py-2">
                     <span className="text-price-green text-[13px]">✓</span>
                     <span className="text-[12px] font-semibold text-price-green">
-                      Gary saved $4,020 on the same flight
+                      Linda saved $4,020 on the same flight
                     </span>
                   </div>
                 )}

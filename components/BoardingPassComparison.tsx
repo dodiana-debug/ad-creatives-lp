@@ -87,7 +87,7 @@ function Receipt({ name, seat, conf, fare, coupon, discount, rotate }: ReceiptPr
         {/* Header */}
         <div className="text-center py-3">
           <p className="text-[10px] font-bold tracking-[0.22em] text-black uppercase">
-            GLOBAL AIRWAYS
+            DELTA AIR LINES
           </p>
           <p className="text-[8px] tracking-[0.14em] uppercase mt-0.5">
             BOOKING RECEIPT
@@ -224,14 +224,14 @@ export default function BoardingPassComparison() {
   return (
     <div className="flex gap-5 justify-center items-start w-full py-2" style={{ overflow: "visible" }}>
       <Receipt
-        name="M. WILSON"
+        name="MARK WILSON"
         seat="3A"
         conf="GL-8821-A"
         fare={3200}
         rotate="rotate(-0.8deg)"
       />
       <Receipt
-        name="L. HENDERSON"
+        name="LINDA HENDERSON"
         seat="3B"
         conf="GL-8822-B"
         fare={3200}
