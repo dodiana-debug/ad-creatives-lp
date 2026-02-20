@@ -7,7 +7,7 @@ export default function HeroCTA() {
         <span className="not-italic text-[#3D6389]">it&apos;s kinda genius.</span>
       </h1>
       <p className="text-[17px] text-text-muted mb-8 leading-relaxed max-w-[480px]">
-        A free browser extension that quietly finds the same seat, same flight, same class, for less than what most people pay.
+        A free browser extension that quietly finds you the same seat, same flight, same class, for less.
       </p>
       <a
         href="https://chromewebstore.google.com/detail/capital-one-shopping-save/nenlahapcbofgnanklpelkaejcehkggg?hl=en-US"

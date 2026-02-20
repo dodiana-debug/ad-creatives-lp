@@ -30,8 +30,8 @@ const PERF_BOTTOM: React.CSSProperties = {
 function Dashes({ double }: { double?: boolean }) {
   const ch = double ? "=" : "-";
   return (
-    <div className="text-[9px] text-[#C8BFB0] leading-none my-1.5 select-none overflow-hidden whitespace-nowrap">
-      {ch.repeat(34)}
+    <div className="text-[11px] text-[#C8BFB0] leading-none my-2 select-none overflow-hidden whitespace-nowrap">
+      {ch.repeat(30)}
     </div>
   );
 }
@@ -52,7 +52,7 @@ function Row({
   const textColor = "text-black";
   return (
     <div
-      className={`flex justify-between text-[10px] leading-relaxed ${bold ? "font-bold" : ""} ${textColor}`}
+      className={`flex justify-between text-[12px] leading-relaxed ${bold ? "font-bold" : ""} ${textColor}`}
     >
       <span className={strike ? "line-through opacity-40" : ""}>{label}</span>
       <span className={strike ? "line-through opacity-40" : ""}>{value}</span>
@@ -76,20 +76,20 @@ function Receipt({ name, seat, conf, fare, coupon, discount, rotate }: ReceiptPr
 
   return (
     <div
-      className="w-[255px] shrink-0 shadow-[0_6px_28px_rgba(0,0,0,0.16),0_1px_4px_rgba(0,0,0,0.08)]"
+      className="w-[300px] shrink-0 shadow-[0_6px_28px_rgba(0,0,0,0.16),0_1px_4px_rgba(0,0,0,0.08)]"
       style={{ ...THERMAL, transform: rotate, overflow: "visible" }}
     >
       {/* Perforated top */}
       <div style={PERF_TOP} />
 
-      <div className="px-5 pt-1 pb-2" style={{ overflow: "visible" }}>
+      <div className="px-6 pt-1 pb-3" style={{ overflow: "visible" }}>
 
         {/* Header */}
         <div className="text-center py-3">
-          <p className="text-[10px] font-bold tracking-[0.22em] text-black uppercase">
+          <p className="text-[12px] font-bold tracking-[0.22em] text-black uppercase">
             DELTA AIR LINES
           </p>
-          <p className="text-[8px] tracking-[0.14em] uppercase mt-0.5">
+          <p className="text-[10px] tracking-[0.14em] uppercase mt-0.5">
             BOOKING RECEIPT
           </p>
         </div>
@@ -97,7 +97,7 @@ function Receipt({ name, seat, conf, fare, coupon, discount, rotate }: ReceiptPr
         <Dashes double />
 
         {/* Passenger block */}
-        <div className="space-y-[3px] py-1">
+        <div className="space-y-[4px] py-1">
           <Row label="PASSENGER" value={name} />
           <Row label="DATE" value="MAR 15 2026" />
           <Row label="CONF #" value={conf} />
@@ -106,8 +106,8 @@ function Receipt({ name, seat, conf, fare, coupon, discount, rotate }: ReceiptPr
         <Dashes />
 
         {/* Flight block */}
-        <div className="py-1 space-y-[3px]">
-          <div className="text-[10px] text-black text-center font-bold tracking-widest my-1">
+        <div className="py-1 space-y-[4px]">
+          <div className="text-[12px] text-black text-center font-bold tracking-widest my-1">
             JFK ───────── CDG
           </div>
           <Row label="DEPARTS" value="08:45" />
@@ -120,7 +120,7 @@ function Receipt({ name, seat, conf, fare, coupon, discount, rotate }: ReceiptPr
         <Dashes />
 
         {/* Pricing block */}
-        <div className="py-1 space-y-[3px]">
+        <div className="py-1 space-y-[4px]">
           <Row
             label="FLIGHT FARE"
             value={`$${fare.toLocaleString()}`}
@@ -140,7 +140,7 @@ function Receipt({ name, seat, conf, fare, coupon, discount, rotate }: ReceiptPr
         {/* Total */}
         <div className="py-1">
           <div className="relative">
-            <div className="flex justify-between text-[10px] font-bold text-black leading-relaxed">
+            <div className="flex justify-between text-[15px] font-bold text-black leading-relaxed">
               <span>AMOUNT PAID</span>
               <span className="relative inline-block">
                 ${paid.toLocaleString()}
@@ -190,10 +190,10 @@ function Receipt({ name, seat, conf, fare, coupon, discount, rotate }: ReceiptPr
           <>
             <Dashes double />
             <div className="text-center py-2">
-              <p className="text-[9px] font-bold tracking-[0.1em]">
+              <p className="text-[11px] font-bold tracking-[0.1em]">
                 *** YOU SAVED ${discount!.toLocaleString()} ***
               </p>
-              <p className="text-[8px] tracking-[0.1em] mt-0.5 uppercase">
+              <p className="text-[10px] tracking-[0.1em] mt-0.5 uppercase">
                 Capital One Shopping
               </p>
             </div>
@@ -204,10 +204,10 @@ function Receipt({ name, seat, conf, fare, coupon, discount, rotate }: ReceiptPr
 
         {/* Footer */}
         <div className="text-center pb-2 pt-1">
-          <p className="text-[8px] tracking-[0.1em] uppercase">
+          <p className="text-[10px] tracking-[0.1em] uppercase">
             Thank you for booking
           </p>
-          <p className="text-[8px] tracking-[0.1em] uppercase">
+          <p className="text-[10px] tracking-[0.1em] uppercase">
             Have a great trip!
           </p>
         </div>
