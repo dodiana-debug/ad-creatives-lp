@@ -1,3 +1,5 @@
+"use client";
+
 export default function SiteHeader() {
   return (
     <header className="w-full bg-white border-b border-[#E8E2D9]">
@@ -12,12 +14,12 @@ export default function SiteHeader() {
             <span className="text-amber-400 text-[12px]">★★★★★</span>
             <span>11M+ users</span>
           </div>
-          <a
-            href="#concierge-section"
+          <button
+            onClick={() => window.dispatchEvent(new CustomEvent("openConcierge"))}
             className="btn hidden sm:inline-flex items-center px-4 h-8 bg-navy hover:bg-navy-hover text-white text-[12px] font-semibold rounded-lg transition-colors duration-150"
           >
-            Check your route
-          </a>
+            Find your coupon codes
+          </button>
         </div>
       </div>
     </header>

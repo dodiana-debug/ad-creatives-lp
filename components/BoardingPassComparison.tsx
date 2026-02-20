@@ -231,7 +231,7 @@ export default function BoardingPassComparison() {
         rotate="rotate(-0.8deg)"
       />
       <Receipt
-        name="G. HENDERSON"
+        name="L. HENDERSON"
         seat="3B"
         conf="GL-8822-B"
         fare={3200}

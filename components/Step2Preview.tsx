@@ -85,7 +85,7 @@ export default function Step2Preview() {
         Step 2 · Save
       </button>
       <h3 className="text-[42px] sm:text-[52px] font-bold text-white leading-tight mb-4">
-        Gary didn&apos;t type a single<br /><span className="italic">coupon code.</span>
+        Linda didn&apos;t type a single<br /><span className="italic">coupon code.</span>
       </h3>
       <p className="text-[17px] text-white/60 leading-relaxed max-w-[540px] mb-8">
         <a href={CWS_URL} target="_blank" rel="noopener noreferrer" className="relative inline-block text-white/80 hover:text-white transition-colors">

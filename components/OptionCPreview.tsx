@@ -84,10 +84,10 @@ export default function OptionCPreview() {
         Step 1 · Install
       </button>
       <h3 className="text-[42px] sm:text-[52px] font-bold text-white leading-tight mb-4">
-        Gary added it to Chrome<br />in 30 seconds. <span className="italic">For free.</span>
+        Linda added it to Chrome<br />in 30 seconds. <span className="italic">For free.</span>
       </h3>
       <p className="text-[17px] text-white/60 leading-relaxed max-w-[540px] mb-8">
-        A coworker mentioned it. Gary found it{" "}
+        A friend mentioned it. Linda found it{" "}
         <a href={CWS_URL} target="_blank" rel="noopener noreferrer" className="relative inline-block text-white/80 hover:text-white transition-colors">
           on the Chrome Web Store
           <svg style={{position:"absolute",bottom:"-2px",left:0,width:"100%",overflow:"visible"}} height="4" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true">

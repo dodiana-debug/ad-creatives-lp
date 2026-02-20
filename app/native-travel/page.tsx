@@ -7,7 +7,8 @@ import OptionCPreview from "@/components/OptionCPreview";
 import Step2Preview from "@/components/Step2Preview";
 import Step3Preview from "@/components/Step3Preview";
 import FooterProof from "@/components/FooterProof";
-import ConciergeSection from "@/components/ConciergeSection";
+import ConciergeWidget from "@/components/ConciergeWidget";
+import SavingsCalculator from "@/components/SavingsCalculator";
 
 
 export default function NativeTravelPage() {
@@ -40,7 +41,7 @@ export default function NativeTravelPage() {
             style={{ fontFamily: "'Shadows Into Light', cursive" }}
             className="text-[32px] text-text-muted"
           >
-            Here&apos;s the 3-step trick Gary used.
+            Here&apos;s the 3-step trick Linda used.
           </p>
           <button
             onClick={() => {
@@ -88,10 +89,8 @@ export default function NativeTravelPage() {
 
       </div>
 
-      {/* ── CONCIERGE SECTION ── */}
-      <div id="concierge-section">
-        <ConciergeSection />
-      </div>
+      {/* ── SAVINGS CALCULATOR ── */}
+      <SavingsCalculator />
 
       {/* ── FOOTER ── */}
       <div className="w-full bg-navy">
@@ -99,6 +98,9 @@ export default function NativeTravelPage() {
           <FooterProof />
         </main>
       </div>
+
+      {/* ── FLOATING CONCIERGE WIDGET ── */}
+      <ConciergeWidget />
 
     </div>
   );

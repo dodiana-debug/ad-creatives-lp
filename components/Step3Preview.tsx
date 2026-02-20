@@ -54,7 +54,7 @@ export default function Step3Preview() {
         Step 3 · Checkout
       </button>
       <h3 className="text-[42px] sm:text-[52px] font-bold text-white leading-tight mb-4">
-        Gary paid $2,560.<br /><span className="italic">Not $3,200.</span>
+        Linda paid $2,560.<br /><span className="italic">Not $3,200.</span>
       </h3>
       <p className="text-[17px] text-white/60 leading-relaxed max-w-[540px] mb-3">
         The best code was already waiting. All he did was click Pay.
@@ -100,13 +100,13 @@ export default function Step3Preview() {
               <span className="text-[13px] text-gray-300 line-through font-medium">$3,200.00</span>
             </div>
             <div className="flex justify-between items-center py-1">
-              <span className="text-[12px] text-green-600 font-medium flex items-center gap-1.5">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#16A34A" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+              <span className="text-[12px] text-gray-700 font-medium flex items-center gap-1.5">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                   <polyline points="20 6 9 17 4 12" />
                 </svg>
                 Capital One Shopping · PFYWX
               </span>
-              <span className="text-[13px] font-bold text-green-600">−$640.00</span>
+              <span className="text-[13px] font-bold text-gray-900">−$640.00</span>
             </div>
           </div>
 
@@ -127,9 +127,9 @@ export default function Step3Preview() {
               href={CWS_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full h-12 bg-[#1B2A4A] text-white text-[14px] font-semibold rounded-xl transition-colors duration-150 hover:bg-[#243755] flex items-center justify-center"
+              className="btn w-full h-[60px] bg-navy hover:bg-navy-hover text-white text-[18px] font-semibold rounded-lg transition-colors duration-150 flex items-center justify-center gap-2"
             >
-              Add to Chrome — Get Codes Like This →
+              Add to Chrome — it&apos;s free
             </a>
             <p className="text-center text-[10px] text-gray-400 mt-2">Secure checkout · No booking fees</p>
           </div>
